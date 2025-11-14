@@ -1,0 +1,7 @@
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/FinanceApplication.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/TransactionType.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/controllers/TransactionController.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/dto/requests/TransactionForm.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/dto/responses/TransactionResponse.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/models/Transaction.java
+/home/tony/Projetos/tony/java/finance/src/main/java/com/tonyzed/finance/repositories/TransactionRepository.java
